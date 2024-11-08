@@ -1,0 +1,1 @@
+Different kinds of dolls from all around the world!
